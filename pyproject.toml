@@ -1,0 +1,19 @@
+[project]
+name = "traceroute"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "ruff>=0.17.6",
+    "scapy>=2.8.0",
+]
+
+[project.scripts]
+traceroute = "traceroute.__main__:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = ""
